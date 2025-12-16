@@ -1,5 +1,8 @@
 # x402
 
+> ⚠️ **Fork notice:** This repository is a fork/derivative of [`coinbase/x402`](https://github.com/coinbase/x402).  
+> Please refer to the upstream repository for the canonical specification and latest updates.
+
 x402 is an open standard for internet native payments. It aims to support all networks (both crypto & fiat) and forms of value (stablecoins, tokens, fiat).
 
 ```typescript
